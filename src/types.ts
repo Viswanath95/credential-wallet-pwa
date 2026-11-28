@@ -1,4 +1,4 @@
-export type CredentialType = 'AADHAR' | 'EKYC' | 'PAN' | 'DRIVING_LICENCE' | 'VOTER_ID';
+export type CredentialType = 'AADHAAR' | 'EKYC' | 'PAN' | 'DRIVING_LICENCE' | 'VOTER_ID';
 
 export type CredentialStatus = 'ACTIVE' | 'EXPIRED' | 'REVOKED';
 
