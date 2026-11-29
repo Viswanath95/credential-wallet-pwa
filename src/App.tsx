@@ -1,3 +1,10 @@
+import { CredentialDashboard } from "./components/CredentialDashboard";
+
 export default function App() {
-  return <h1>Sandbox Wallet</h1>;
+  return (
+    <main>
+      <h1>Sandbox Wallet</h1>
+      <CredentialDashboard />
+    </main>
+  );
 }
