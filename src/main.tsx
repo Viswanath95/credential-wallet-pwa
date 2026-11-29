@@ -3,6 +3,7 @@ import { createRoot } from 'react-dom/client'
 import { Provider } from 'react-redux'
 import App from './App.tsx'
 import { makeStore } from './store/index.ts'
+import './styles.css'
 
 const store = makeStore()
 
