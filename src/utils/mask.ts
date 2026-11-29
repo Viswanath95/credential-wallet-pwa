@@ -19,7 +19,7 @@ export function maskValue(value: string, visibleChars = 4, maskChar = 'X'): stri
 }
 
 /** The trailing characters that stay visible when masked ('' if fully masked). */
-export function visibleTrail(value: string, visibleChars = 4): string {
+export function visibleTail(value: string, visibleChars = 4): string {
     const alnum = [...value].filter((c) => MASKABLE.test(c));
     return alnum.length > visibleChars ? alnum.slice(-visibleChars).join('') : '';
 }

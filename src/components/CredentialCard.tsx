@@ -1,4 +1,5 @@
 import type { Credential, CredentialStatus, CredentialType } from '../types';
+import { SecureDataMask } from './SecureDataMask';
 
 const TYPE_LABEL: Record<CredentialType, string> = {
     AADHAAR: 'Identity',
@@ -45,10 +46,7 @@ export function CredentialCard({ credential }: { credential: Credential }) {
                     <dd>{expiresOn ? <time dateTime={expiresOn}>{formatDate(expiresOn)}</time> : 'No expiry'}</dd>
                 </div>
             </dl>
-            {/* TEMPORARY - Step 9 replaces this with <SecureDataMask /> */}
-            <p>
-                {sensitive.label} : {sensitive.value}
-            </p>
+            <SecureDataMask label={sensitive.label} value={sensitive.value} />
         </article>
     );
 }
