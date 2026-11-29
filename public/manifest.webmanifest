@@ -1,0 +1,13 @@
+{
+  "name": "Sandbox Wallet",
+  "short_name": "Wallet",
+  "description": "Verifiable credential wallet for the UIDAI Sandbox (mock data).",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f5f6f8",
+  "theme_color": "#1b3a6b",
+  "icons": [
+    { "src": "/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}

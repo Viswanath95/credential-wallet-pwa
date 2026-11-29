@@ -71,6 +71,14 @@ describe('CredentialDashboard', () => {
     expect(screen.queryByRole('list', { name: /your credentials/i })).not.toBeInTheDocument();
   });
 
+   it('tells the user when data came from the offline cache', async () => {
+    mockFetch.mockResolvedValue({ credentials: sample, source: 'cache', cachedAt: '2026-11-20T10:30:00.000Z' });
+    renderDashboard();
+
+    expect(await screen.findByText(/showing saved data/i)).toBeInTheDocument();
+  });
+
+
   it('shows the error state and recovers when Try again succeeds', async () => {
     mockFetch.mockRejectedValueOnce(new ApiError('The credential service is temporarily unavailable.', 500));
     renderDashboard();

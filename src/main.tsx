@@ -2,7 +2,8 @@ import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import { Provider } from 'react-redux'
 import App from './App.tsx'
-import { makeStore } from './store/index.ts'
+import { makeStore } from './store'
+import { registerServiceWorker } from './serviceWorkerRegistration'
 import './styles.css'
 
 const store = makeStore()
@@ -14,3 +15,5 @@ createRoot(document.getElementById('root')!).render(
     </Provider>
   </StrictMode>,
 )
+
+registerServiceWorker()
